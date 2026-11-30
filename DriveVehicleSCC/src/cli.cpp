@@ -1,0 +1,3 @@
+#include "Simulation.h"
+#include <iostream>
+int main(int argc,char**argv){try{if(argc<2){std::cerr<<"Usage: scc_batch config/default.cfg [output.csv]\n";return 1;}scc::Simulation s(scc::Config::load(argv[1]));s.run();if(argc>2)s.saveCsv(argv[2]);auto m=s.metrics();std::cout<<"mass="<<s.config().mass()<<" kg; "<<s.reason()<<" at "<<s.current().t<<" s; gap="<<m.minGap<<" m; RMSE="<<m.rmseGap<<" m; min TTC="<<m.minTTC<<" s; decel="<<m.maxDecel<<" m/s2; jerk="<<m.maxJerk<<" m/s3\n";return s.reason()=="Numerical error"||s.reason().rfind("Controller error:",0)==0?2:0;}catch(const std::exception&e){std::cerr<<e.what()<<'\n';return 1;}}

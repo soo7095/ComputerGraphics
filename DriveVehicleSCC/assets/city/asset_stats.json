@@ -1,0 +1,147 @@
+{
+  "Building_Large_2": {
+    "parts": 12,
+    "triangles": 45122,
+    "points": 64052,
+    "size_m": [
+      20.64410972595215,
+      16.644596099853516,
+      28.000038146972656
+    ]
+  },
+  "Building_Medium_2_001": {
+    "parts": 12,
+    "triangles": 25612,
+    "points": 40886,
+    "size_m": [
+      15.055683135986328,
+      13.055681228637695,
+      25.00865936279297
+    ]
+  },
+  "Building_Small_1": {
+    "parts": 13,
+    "triangles": 18344,
+    "points": 27809,
+    "size_m": [
+      12.460000991821289,
+      14.536008834838867,
+      17.025970458984375
+    ]
+  },
+  "Sidewalk_Straight_3m": {
+    "parts": 1,
+    "triangles": 60,
+    "points": 82,
+    "size_m": [
+      3.0,
+      3.0099997520446777,
+      0.15000005066394806
+    ]
+  },
+  "Sidewalk_Corner_Round_3m": {
+    "parts": 1,
+    "triangles": 177,
+    "points": 165,
+    "size_m": [
+      3.0099997520446777,
+      3.010000228881836,
+      0.15000003576278687
+    ]
+  },
+  "Prop_Planter_Single": {
+    "parts": 2,
+    "triangles": 118,
+    "points": 218,
+    "size_m": [
+      2.0,
+      2.0,
+      0.6000000238418579
+    ]
+  },
+  "Prop_Bollard": {
+    "parts": 1,
+    "triangles": 190,
+    "points": 225,
+    "size_m": [
+      0.21626752614974976,
+      0.2273970991373062,
+      0.8917761445045471
+    ]
+  },
+  "Prop_ManholeCover": {
+    "parts": 1,
+    "triangles": 118,
+    "points": 120,
+    "size_m": [
+      0.9251128435134888,
+      0.9251128435134888,
+      0.03297102451324463
+    ]
+  },
+  "Prop_Drain": {
+    "parts": 1,
+    "triangles": 10,
+    "points": 20,
+    "size_m": [
+      0.5851886868476868,
+      0.5851886868476868,
+      0.040405962616205215
+    ]
+  },
+  "Prop_ACUnit": {
+    "parts": 1,
+    "triangles": 136,
+    "points": 136,
+    "size_m": [
+      0.893168568611145,
+      0.34707120060920715,
+      0.6000000238418579
+    ]
+  },
+  "City_Office": {
+    "parts": 3,
+    "triangles": 2004,
+    "size_m": [
+      16,
+      14,
+      22.9
+    ],
+    "source": "procedural original"
+  },
+  "City_Apartments": {
+    "parts": 3,
+    "triangles": 2112,
+    "size_m": [
+      15,
+      12,
+      16.7
+    ],
+    "source": "procedural original"
+  },
+  "City_Shops": {
+    "parts": 3,
+    "triangles": 936,
+    "size_m": [
+      18,
+      11,
+      7.4
+    ],
+    "source": "procedural original"
+  },
+  "City_Civic": {
+    "parts": 3,
+    "triangles": 1992,
+    "size_m": [
+      18,
+      15,
+      13.6
+    ],
+    "source": "procedural original"
+  },
+  "TreeMesh": {
+    "parts": 6,
+    "triangles": 7466,
+    "source": "bundled CC0 pine bark + procedural opaque leaf clusters; original foliage file retained but not loaded"
+  }
+}

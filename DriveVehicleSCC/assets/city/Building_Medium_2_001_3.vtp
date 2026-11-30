@@ -1,0 +1,35 @@
+<?xml version="1.0"?>
+<VTKFile type="PolyData" version="0.1" byte_order="LittleEndian" header_type="UInt32" compressor="vtkZLibDataCompressor">
+  <PolyData>
+    <Piece NumberOfPoints="24"                   NumberOfVerts="0"                    NumberOfLines="0"                    NumberOfStrips="0"                    NumberOfPolys="12"                  >
+      <PointData Normals="Normals" TCoords="TCoords">
+        <DataArray type="Float32" Name="Normals" NumberOfComponents="3" format="appended" RangeMin="1"                    RangeMax="1"                    offset="0"                   />
+        <DataArray type="Float32" Name="TCoords" NumberOfComponents="2" format="appended" RangeMin="0.15168294311"        RangeMax="1.3113511271"         offset="52"                  />
+      </PointData>
+      <CellData>
+      </CellData>
+      <Points>
+        <DataArray type="Float32" Name="Points" NumberOfComponents="3" format="appended" RangeMin="5.8906042057"         RangeMax="22.241967075"         offset="192"                 />
+      </Points>
+      <Verts>
+        <DataArray type="Int64" Name="connectivity" format="appended" RangeMin=""                     RangeMax=""                     offset="408"                 />
+        <DataArray type="Int64" Name="offsets" format="appended" RangeMin=""                     RangeMax=""                     offset="424"                 />
+      </Verts>
+      <Lines>
+        <DataArray type="Int64" Name="connectivity" format="appended" RangeMin=""                     RangeMax=""                     offset="440"                 />
+        <DataArray type="Int64" Name="offsets" format="appended" RangeMin=""                     RangeMax=""                     offset="456"                 />
+      </Lines>
+      <Strips>
+        <DataArray type="Int64" Name="connectivity" format="appended" RangeMin=""                     RangeMax=""                     offset="472"                 />
+        <DataArray type="Int64" Name="offsets" format="appended" RangeMin=""                     RangeMax=""                     offset="488"                 />
+      </Strips>
+      <Polys>
+        <DataArray type="Int64" IdType="1" Name="connectivity" format="appended" RangeMin=""                     RangeMax=""                     offset="504"                 />
+        <DataArray type="Int64" Name="offsets" format="appended" RangeMin=""                     RangeMax=""                     offset="624"                 />
+      </Polys>
+    </Piece>
+  </PolyData>
+  <AppendedData encoding="base64">
+   _AQAAAACAAAAgAQAAFAAAAA==eF5jYACBhv0McDDKRmYDAMKoHek=AQAAAACAAADAAAAAVwAAAA==eF7z0460ZwCCY0HSdiD6BJhusPcDi8No3PJX5kaA5dd2yILlN4DpBvurYPEG+5uV4WD52RJKYPk5YBomTlj+XnYQWL4lwAwsfx/Mb7BvA/Mb7AE8FCxqAQAAAACAAAAgAQAAjwAAAA==eF7bcL1hv+6mnQcuH7hhqz7F/gA6O3OzhcMGqBoQW+TUfQeYmjemCzDYyGpA7IKFjfujd+48EDzX0cFd3/4AOjv66E64GhD7xQLHA5F3dx44eGOCY7f+fAx2rthyR5gaELtHf74DTM2bBY4YbGQ1IPYDwWz7oPM7DzRudASx9yOxweK3dPLg4iA2AO/Gm4U=AAAAAACAAAAAAAAAAAAAAACAAAAAAAAAAAAAAACAAAAAAAAAAAAAAACAAAAAAAAAAAAAAACAAAAAAAAAAAAAAACAAAAAAAAAAQAAAACAAAAgAQAARwAAAA==eF5dyDcSgEAQA8HFc3hzwP9/SsAoQEq6RhHfKizjP3WBNXbY2q9usMcRB/vVCSdccbFfPeOGJx72q3fMeONjv/rCF55IAZo=AQAAAACAAABgAAAAKAAAAA==eF5jZoAANijNCaV5oDQ/lBaC0qJQWgJKS0NpOSitCKVVoDQAIoAA6w==
+  </AppendedData>
+</VTKFile>

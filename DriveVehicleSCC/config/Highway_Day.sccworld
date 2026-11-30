@@ -1,0 +1,15 @@
+{
+  "format": "scc.world.v1",
+  "enabled": true,
+  "terrain": true,
+  "trees": true,
+  "barriers": true,
+  "skybox": false,
+  "imageBasedLighting": false,
+  "treesPerSide": 7,
+  "terrainWidth": 43,
+  "terrainRelief": 1.1,
+  "roadShoulder": 1.25,
+  "treeOffset": 12.5,
+  "worldBrightness": 1.0
+}

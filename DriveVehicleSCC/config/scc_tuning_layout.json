@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "columns": 2,
+  "linkX": true,
+  "events": true,
+  "plots": [
+    {
+      "title": "Velocity",
+      "signals": [
+        "ego.v",
+        "lead.v",
+        "scc.vset"
+      ],
+      "hidden": [],
+      "autoY": true,
+      "ymin": 0,
+      "ymax": 1,
+      "y2min": 0,
+      "y2max": 1
+    },
+    {
+      "title": "Distance",
+      "signals": [
+        "rel.rd",
+        "scc.rdset"
+      ],
+      "hidden": [],
+      "autoY": true,
+      "ymin": 0,
+      "ymax": 1,
+      "y2min": 0,
+      "y2max": 1
+    },
+    {
+      "title": "Acceleration & bounds",
+      "signals": [
+        "ego.a",
+        "scc.des",
+        "scc.raw",
+        "cfg.scc.ax_min",
+        "cfg.scc.ax_max"
+      ],
+      "hidden": [],
+      "autoY": true,
+      "ymin": 0,
+      "ymax": 1,
+      "y2min": 0,
+      "y2max": 1
+    },
+    {
+      "title": "Gas / Brake",
+      "signals": [
+        "pedal.gas",
+        "pedal.brake"
+      ],
+      "hidden": [],
+      "autoY": true,
+      "ymin": 0,
+      "ymax": 1,
+      "y2min": 0,
+      "y2max": 1
+    },
+    {
+      "title": "TTC & threshold",
+      "signals": [
+        "rel.ttc",
+        "cfg.scc.ttc_threshold"
+      ],
+      "hidden": [],
+      "autoY": true,
+      "ymin": 0,
+      "ymax": 1,
+      "y2min": 0,
+      "y2max": 1
+    },
+    {
+      "title": "Ax tracking error & jerk",
+      "signals": [
+        "pedal.err",
+        "ego.jerk"
+      ],
+      "hidden": [],
+      "autoY": true,
+      "ymin": 0,
+      "ymax": 1,
+      "y2min": 0,
+      "y2max": 1
+    }
+  ]
+}

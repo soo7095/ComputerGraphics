@@ -1,0 +1,103 @@
+﻿Category,Signal_ID,Display_name,Unit,Discrete
+Ego,ego.s,Ego front position,m,0
+Ego,ego.v,Ego speed,km/h,0
+Ego,ego.a,Actual acceleration,m/s²,0
+Ego,ego.jerk,Jerk,m/s³,0
+Lateral,lat.x,Global X,m,0
+Lateral,lat.y,Global Y,m,0
+Lateral,lat.yaw,Yaw angle,deg,0
+Lateral,lat.vy,Lateral velocity,m/s,0
+Lateral,lat.r,Yaw rate,deg/s,0
+Lateral,lat.ay,Lateral acceleration,m/s²,0
+Steering,lat.steer,Actual steering angle,deg,0
+Steering,lat.steer_cmd,Steering command,deg,0
+Lateral,lat.fy_f,Front axle lateral force,N,0
+Lateral,lat.fy_r,Rear axle lateral force,N,0
+Lateral,lat.alpha_f,Front tire slip angle,deg,0
+Lateral,lat.alpha_r,Rear tire slip angle,deg,0
+Path,lat.ref_y,Reference Y,m,0
+Path,lat.ey,Cross-track error (ref - ego),m,0
+Path,lat.epsi,Heading error (ref - ego),deg,0
+Lead,lead.s,Lead front position,m,0
+Lead,lead.v,Lead speed,km/h,0
+Lead,lead.a,Lead acceleration,m/s²,0
+Relative,rel.rd,RD,m,0
+Relative,rel.rv,RV (lead - ego),m/s,0
+Relative,rel.ttc,Closing TTC,s,0
+Relative,rel.valid,Target valid,flag,1
+SCC,scc.vset,Set speed,km/h,0
+SCC,scc.rdset,RD set,m,0
+SCC,scc.err_rd,RD error (actual - set),m,0
+SCC,scc.raw,Raw ax command,m/s²,0
+SCC,scc.des,Desired acceleration,m/s²,0
+SCC,scc.cruise,Cruise acceleration,m/s²,0
+SCC,scc.follow,Follow acceleration,m/s²,0
+SCC,scc.krd,K_RD,gain,0
+SCC,scc.krv,K_RV,gain,0
+SCC,scc.ttc,Chart TTC,s,0
+SCC,scc.mode,Mode (1/2/3/4),index,1
+SCC,scc.aeb,AEB flag,flag,1
+Gas / Brake,pedal.gas,Gas,0..1,0
+Gas / Brake,pedal.brake,Brake,0..1,0
+Gas / Brake,pedal.err,Ax error (desired - actual),m/s²,0
+Gas / Brake,pedal.raw,PI raw,ratio,0
+Gas / Brake,pedal.sat,PI saturated,ratio,0
+Gas / Brake,pedal.filter,Filter output,ratio,0
+Gas / Brake,pedal.integral,PI integral,ratio,0
+Powertrain,engine.rpm,Engine speed,rpm,0
+Powertrain,engine.torque,Engine torque,Nm,0
+Powertrain,engine.converter,Converter torque,Nm,0
+Powertrain,engine.gear,Gear,index,1
+Brake,brake.pressure,Brake pressure (model),model unit,0
+Resistance,force.drag,Air drag,N,0
+Resistance,force.roll,Rolling resistance,N,0
+Resistance,force.grade,Grade force,N,0
+Wheel / FL,wheel.FL.omega,FL angular speed,rad/s,0
+Wheel / FL,wheel.FL.angle,FL angle,rad,0
+Wheel / FL,wheel.FL.slip,FL slip ratio,ratio,0
+Wheel / FL,wheel.FL.fx,FL longitudinal force,N,0
+Wheel / FL,wheel.FL.fz,FL vertical load,N,0
+Wheel / FL,wheel.FL.drive,FL drive torque,Nm,0
+Wheel / FL,wheel.FL.brake,FL brake torque,Nm,0
+Wheel / FR,wheel.FR.omega,FR angular speed,rad/s,0
+Wheel / FR,wheel.FR.angle,FR angle,rad,0
+Wheel / FR,wheel.FR.slip,FR slip ratio,ratio,0
+Wheel / FR,wheel.FR.fx,FR longitudinal force,N,0
+Wheel / FR,wheel.FR.fz,FR vertical load,N,0
+Wheel / FR,wheel.FR.drive,FR drive torque,Nm,0
+Wheel / FR,wheel.FR.brake,FR brake torque,Nm,0
+Wheel / RL,wheel.RL.omega,RL angular speed,rad/s,0
+Wheel / RL,wheel.RL.angle,RL angle,rad,0
+Wheel / RL,wheel.RL.slip,RL slip ratio,ratio,0
+Wheel / RL,wheel.RL.fx,RL longitudinal force,N,0
+Wheel / RL,wheel.RL.fz,RL vertical load,N,0
+Wheel / RL,wheel.RL.drive,RL drive torque,Nm,0
+Wheel / RL,wheel.RL.brake,RL brake torque,Nm,0
+Wheel / RR,wheel.RR.omega,RR angular speed,rad/s,0
+Wheel / RR,wheel.RR.angle,RR angle,rad,0
+Wheel / RR,wheel.RR.slip,RR slip ratio,ratio,0
+Wheel / RR,wheel.RR.fx,RR longitudinal force,N,0
+Wheel / RR,wheel.RR.fz,RR vertical load,N,0
+Wheel / RR,wheel.RR.drive,RR drive torque,Nm,0
+Wheel / RR,wheel.RR.brake,RR brake torque,Nm,0
+Config / SCC,cfg.scc.safety_gap,Safety gap (config),m,0
+Config / SCC,cfg.scc.time_gap,Time gap (config),s,0
+Config / SCC,cfg.scc.krd,K_RD base (config),gain,0
+Config / SCC,cfg.scc.krv,K_RV base (config),gain,0
+Config / SCC,cfg.scc.rd_lower,Follow entry range,m,0
+Config / SCC,cfg.scc.rd_upper,Follow exit range,m,0
+Config / SCC,cfg.scc.object_range,Object range,m,0
+Config / SCC,cfg.scc.ttc_threshold,TTC threshold,s,0
+Config / SCC,cfg.scc.ax_min,Ax lower limit,m/s²,0
+Config / SCC,cfg.scc.ax_max,Ax upper limit,m/s²,0
+Config / SCC,cfg.scc.stop_ax,Stop ax (raw),m/s²,0
+Config / SCC,cfg.scc.aeb_ax,AEB ax (raw),m/s²,0
+Config / Gas-Brake,cfg.pedal.kp,Pedal Kp (config),gain,0
+Config / Gas-Brake,cfg.pedal.ki,Pedal Ki (config),gain,0
+Config / Gas-Brake,cfg.pedal.aw,Anti-windup (config),gain,0
+Config / Gas-Brake,cfg.pedal.dead_low,Pedal dead zone low,ratio,0
+Config / Gas-Brake,cfg.pedal.dead_high,Pedal dead zone high,ratio,0
+Config / Vehicle & road,cfg.road.mu,Road friction (config),ratio,0
+Config / Vehicle & road,cfg.road.grade_percent,Road grade (config),%,0
+Config / Vehicle & road,cfg.tire.radius,Rolling radius (config),m,0
+Config / Vehicle & road,cfg.vehicle.mass,Total vehicle mass (derived),kg,0

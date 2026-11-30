@@ -1,0 +1,35 @@
+<?xml version="1.0"?>
+<VTKFile type="PolyData" version="0.1" byte_order="LittleEndian" header_type="UInt32" compressor="vtkZLibDataCompressor">
+  <PolyData>
+    <Piece NumberOfPoints="384"                  NumberOfVerts="0"                    NumberOfLines="0"                    NumberOfStrips="0"                    NumberOfPolys="104"                 >
+      <PointData Normals="Normals" TCoords="TCoords">
+        <DataArray type="Float32" Name="Normals" NumberOfComponents="3" format="appended" RangeMin="0.99999998654"        RangeMax="1.0000000672"         offset="0"                   />
+        <DataArray type="Float32" Name="TCoords" NumberOfComponents="2" format="appended" RangeMin="0"                    RangeMax="1.4142135624"         offset="348"                 />
+      </PointData>
+      <CellData>
+      </CellData>
+      <Points>
+        <DataArray type="Float32" Name="Points" NumberOfComponents="3" format="appended" RangeMin="1.1220815328"         RangeMax="3.2624734465"         offset="764"                 />
+      </Points>
+      <Verts>
+        <DataArray type="Int64" Name="connectivity" format="appended" RangeMin=""                     RangeMax=""                     offset="2020"                />
+        <DataArray type="Int64" Name="offsets" format="appended" RangeMin=""                     RangeMax=""                     offset="2036"                />
+      </Verts>
+      <Lines>
+        <DataArray type="Int64" Name="connectivity" format="appended" RangeMin=""                     RangeMax=""                     offset="2052"                />
+        <DataArray type="Int64" Name="offsets" format="appended" RangeMin=""                     RangeMax=""                     offset="2068"                />
+      </Lines>
+      <Strips>
+        <DataArray type="Int64" Name="connectivity" format="appended" RangeMin=""                     RangeMax=""                     offset="2084"                />
+        <DataArray type="Int64" Name="offsets" format="appended" RangeMin=""                     RangeMax=""                     offset="2100"                />
+      </Strips>
+      <Polys>
+        <DataArray type="Int64" IdType="1" Name="connectivity" format="appended" RangeMin=""                     RangeMax=""                     offset="2116"                />
+        <DataArray type="Int64" Name="offsets" format="appended" RangeMin=""                     RangeMax=""                     offset="3232"                />
+      </Polys>
+    </Piece>
+  </PolyData>
+  <AppendedData encoding="base64">
+   _AQAAAACAAAAAEgAA8QAAAA==eF7t1LENwkAMBdAraNmCDBAkWtKxADVz0EaCDrEFmYA+V8MCDEFBwwDY4p9jE9p0P9KXnpST47uLnFLbJHsGPzf75nU4riUX78d1p2s0nfd7tmqQYH2v6yTBWk/rSoKX9Xnx7aMNljW9W2+WmtnVN8u3s+vHLO+y698stbLbr1m+nZf1vJKcvLGmlyy8UVNTeaMHTTB61gRjj1kSfL9tO+1DEowzLOvNOPNS34zzKP2YcaelfzP+gbJf8/dvaavh36H/GPdEj835kzh/OH+mNe6JHpvzJ3H+cP5Ma9wTPTbnT+L84fyZ1rgn+tcfd1gjNA==AQAAAACAAAAADAAAJQEAAA==eF7tUjuOwjAUdE3PBaBLvWUmYQ+RE2yBxCnSUaz2CkgoFdmWBik+BkI0NHuR9Tjz+DhHwJGi5+c373neaJxraxc/xrb+7TcxH2NbN00T8zESsxJ+JXwhfCH8XPi58E54p/q5GuuM7O+rsb+vxKESH9UL1QvDQ3i4O3f7pvW0fzr/9f2Un5vwf90v3T/VJ9Uv1Xd26ci3vX3usN8dBv/3g9ll6TfHNcLvwxnhzodaGTD+ejouQg/zgTmxrBPLn2fesUYMsdfTR6e8VB3CQ/3QPHx9bzty0nvQ+xAfiB/Et7Ro94azPsM8zR0012uu11yvuZFnwnuwvWxP29t0eNKllC6QLpAukC6QLlH3h4ey/7P/s/+z/7P/s/+z/7P/38P//1Qicm0=AQAAAACAAAAAEgAAmwMAAA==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AQAAAACAAABAAwAAzAAAAA==eF4txRF7AgEAANDWFxwEwWAwCIKDIAiC4CAIgiAIgmAwGARBEOwnBEEwCIIgCIIgCIIgCIIgCIIgCAZBENx78lKJWOC0M373hz+ddc6h8y646JLLjlxx1TXX3XDTLbfd88BDj/znsSeeeua5F1565bU33nrnvQ8++uSzL7765ruDt/iscw6dd8FFl1x25Iqrrrnuhptuue0vf/vHHXfdc9+/HnnuhZdeee2Nt95574OPPvnsi6+++e5/P/x0IhmXcuC0Mw4d+QXMdDHe
+  </AppendedData>
+</VTKFile>

@@ -1,0 +1,7 @@
+#include "ReviewData.h"
+#include <iostream>
+#include <stdexcept>
+#include <cmath>
+using namespace scc;
+static void check(bool b,const char*m){if(!b)throw std::runtime_error(m);}
+int main(int argc,char**argv){try{if(argc!=2)return 1;std::vector<Sample> d(4);for(size_t i=0;i<d.size();++i)d[i].t=i*.1;d[1].scc.mode=Mode::Follow;d[2].scc.mode=Mode::Follow;d[3].scc.mode=Mode::AEB;d[2].egoA=-2.1;d[2].leadPresent=true;d[2].rd=10;d[2].rv=-2;d[2].egoV=10;d[2].leadV=8;d[3].leadPresent=true;d[3].rd=-.1;check(!reviewIndex({},0),"empty");check(!reviewIndex(d,-1)&&!reviewIndex(d,1),"no extrapolation");check(reviewIndex(d,.14)==1&&reviewIndex(d,.16)==2&&reviewIndex(d,.3)==3,"nearest/end");check(reviewEvents(d).size()==4,"mode, threshold, collision");check(traceValue(d[2],TraceField::TTC)==5,"TTC closing");check(!traceValue(d[0],TraceField::TTC),"invalid TTC");check(traceValue(d[2],TraceField::Speed)==36,"speed unit");check(!traceValue(d[0],TraceField::Speed,true),"absent lead");check(traceIndices(d,3)==std::vector<size_t>({0,2,3}),"trace includes endpoints");Simulation sim(Config::load(argv[1]));sim.run();auto before=sim.records();for(double t=0;t<=before.back().t;t+=.037){auto i=reviewIndex(before,t);check(i.has_value(),"valid time");}check(before.size()==sim.records().size()&&before.back().egoS==sim.records().back().egoS,"review read-only");std::cout<<"Review data tests passed: nearest, independent durations, TTC, events, sparse paths, immutable core\n";return 0;}catch(const std::exception&e){std::cerr<<e.what()<<'\n';return 1;}}

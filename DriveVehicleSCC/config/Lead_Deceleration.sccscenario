@@ -1,0 +1,27 @@
+# DriveVehicleSCC example configuration component
+[road]
+path_amplitude_m=0
+path_wavelength_m=150
+length=300
+width=3.5
+mu=1
+grade_percent=0
+
+[scenario]
+lateral_mode=0
+steer_angle_deg=0
+lateral_y0_m=0
+lateral_yaw0_deg=0
+ego_front=10
+lead_front=50
+ego_speed_kmh=36
+lead_speed_kmh=36
+lead_enabled=1
+profile_type=0
+profile=0 0; 5 -2; 8 0; 12 1; 16 0
+
+[run]
+duration=30
+controller_dt=0.01
+physics_dt=0.001
+render_dt=0.02
